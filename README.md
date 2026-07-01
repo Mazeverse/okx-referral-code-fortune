@@ -42,3 +42,7 @@ Find a random OKX referral code with a fun fortune machine. Discover invite code
 ## Deploy
 
 Upload this repository to GitHub and connect it to Vercel.
+
+## Live URL
+
+https://okx-referral-code-fortune.vercel.app/
